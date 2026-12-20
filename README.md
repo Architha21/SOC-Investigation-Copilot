@@ -226,3 +226,19 @@ It is intended for security analyst assistance and does not replace professional
 ## Author
 
 Developed as a cybersecurity portfolio project to demonstrate practical SOC investigation, security log analysis, incident correlation, and Python automation skills.
+
+## 📸 Dashboard Screenshots
+
+The SOC Investigation Copilot provides an interactive dashboard for security event investigation, incident analysis, IOC enrichment, and report generation.
+
+### 1. Security Overview
+![Security Overview](screenshots/overview.png)
+
+### 2. Incident Investigation
+![Incident Investigation](screenshots/incident-investigation.png)
+
+### 3. IOC Analysis
+![IOC Analysis](screenshots/ioc-analysis.png)
+
+### 4. Reports and Exports
+![Reports and Exports](screenshots/reports-exports.png)

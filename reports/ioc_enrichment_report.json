@@ -1,0 +1,30 @@
+{
+    "alex_WIN-001": {
+        "ip_addresses": [
+            {
+                "indicator": "192.168.1.25",
+                "type": "IP address",
+                "classification": "Private address",
+                "reputation_status": "Not checked",
+                "source_event_types": [
+                    "AUTH_FAILED",
+                    "AUTH_SUCCESS"
+                ],
+                "analyst_guidance": "Validate the indicator using approved threat-intelligence sources and investigate its surrounding activity."
+            },
+            {
+                "indicator": "203.0.113.50",
+                "type": "IP address",
+                "classification": "Documentation address",
+                "reputation_status": "Not checked",
+                "source_event_types": [
+                    "NETWORK_CONNECTION"
+                ],
+                "analyst_guidance": "Validate the indicator using approved threat-intelligence sources and investigate its surrounding activity."
+            }
+        ],
+        "domains": [],
+        "urls": [],
+        "file_hashes": []
+    }
+}

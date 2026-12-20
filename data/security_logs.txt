@@ -1,0 +1,7 @@
+2026-11-04 09:00:12 | AUTH_FAILED | user=alex | src_ip=192.168.1.25 | host=WIN-001
+2026-11-04 09:01:10 | AUTH_FAILED | user=alex | src_ip=192.168.1.25 | host=WIN-001
+2026-11-04 09:02:05 | AUTH_FAILED | user=alex | src_ip=192.168.1.25 | host=WIN-001
+2026-11-04 09:03:20 | AUTH_SUCCESS | user=alex | src_ip=192.168.1.25 | host=WIN-001
+2026-11-04 09:05:15 | POWERSHELL_EXEC | user=alex | host=WIN-001 | command=powershell.exe
+2026-11-04 09:06:30 | NETWORK_CONNECTION | user=alex | host=WIN-001 | dest_ip=203.0.113.50
+2026-11-04 09:07:45 | EDR_BLOCK | user=alex | host=WIN-001 | file=payload.exe | action=blocked

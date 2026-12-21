@@ -82,6 +82,7 @@ It provides investigation insights through rule-based analysis and a Streamlit d
 ## Project Structure
 
 ```text
+
 SOC-Investigation-Copilot/
 │
 ├── data/
@@ -102,11 +103,24 @@ SOC-Investigation-Copilot/
 │   └── main.py
 │
 ├── tests/
-│
 ├── reports/
 │
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── SETUP.md
+│   ├── TESTING.md
+│   ├── SAMPLE_INVESTIGATION.md
+│   └── LIMITATIONS.md
+│
+├── screenshots/
+│   ├── overview.png
+│   ├── incident-investigation.png
+│   ├── ioc-analysis.png
+│   └── reports-exports.png
+│
 ├── dashboard.py
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
 ## Installation and Setup

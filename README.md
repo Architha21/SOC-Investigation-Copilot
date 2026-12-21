@@ -217,11 +217,23 @@ Dashboard and Report Exports
 - Analyst-approved response workflow.
 - Improved incident visualization and reporting.
 
+## Project Benefits
+
+SOC Investigation Copilot aims to support security analysts by:
+
+- Reducing manual effort involved in reviewing and correlating security logs.
+- Bringing related security events, risk indicators, IOCs and MITRE ATT&CK mappings into a centralized investigation dashboard.
+- Helping analysts identify suspicious activity and prioritize incidents for further investigation.
+- Streamlining investigation workflows through structured findings and downloadable reports.
+- Potentially reducing the time required for initial investigation and evidence review.
+
 ## Disclaimer
 
 SOC Investigation Copilot is an educational and portfolio project developed to demonstrate cybersecurity investigation concepts and Python development skills.
 
-It is intended for security analyst assistance and does not replace professional SOC investigation, threat intelligence validation, or incident response procedures.
+It is designed to assist security analysts with security event analysis and investigation workflows. It does not replace professional SOC investigation, threat intelligence validation, or established incident response procedures.
+
+The project uses sample security logs. Its risk scores, verdicts and findings are decision-support indicators and must be reviewed by a human analyst before taking security action.
 
 ## Author
 

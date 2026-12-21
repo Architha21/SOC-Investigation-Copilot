@@ -120,7 +120,7 @@ SOC-Investigation-Copilot/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Architha21/SOC-Investigation-Copilot.git
 cd SOC-Investigation-Copilot
 ```
 
